@@ -18,7 +18,9 @@ jobs:
       - name: Setup Java
         uses: actions/setup-java@v4
         with:
-          distribution: "temurin"
+          distribution: "temurin"defaultConfig {
+    minSdkVersion 21
+}
           java-version: "17"
 
       - name: Setup Flutter
